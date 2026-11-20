@@ -1,0 +1,6 @@
+db("teste").collection("aula").insertOne(
+    {
+        nome: "henrique",
+        idade: 18
+    }
+)

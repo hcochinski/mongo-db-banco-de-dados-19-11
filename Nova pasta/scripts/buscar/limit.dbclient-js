@@ -1,0 +1,2 @@
+// Active: 1795127662318@@hcochinski_db_user@2008112340@teste
+db("teste").collection("aula").find().limit(3)

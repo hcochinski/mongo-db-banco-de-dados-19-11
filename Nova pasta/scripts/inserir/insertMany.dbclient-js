@@ -1,0 +1,21 @@
+// Active: 1795127662318@@hcochinski_db_user@2008112340@teste
+db("teste").collection("aula").insertMany(
+    [
+        {
+            nome:"Anuar",
+            idade: 28
+        },
+        {
+            nome:"Gabriel",
+            idade: 19
+        },
+        {
+            nome: "Henrique",
+            idade: 18
+        },
+        {
+            nome: "Thiago",
+            idade: 19
+        }
+    ]
+)

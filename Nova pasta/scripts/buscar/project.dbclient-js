@@ -1,0 +1,8 @@
+// Active: 1795127662318@@hcochinski_db_user@2008112340@teste
+db("teste").collection("aula").find(
+    {},
+    {
+        nome: 1,
+        idade: 0
+    }
+)
