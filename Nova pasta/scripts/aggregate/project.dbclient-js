@@ -1,0 +1,7 @@
+// Active: 1795730678384@@hcochinski_db_user@2008112340@teste
+db("teste").collection("aula").aggregate([{
+    $project:{
+        nome: 1,
+        id: 0,
+    }
+}])
